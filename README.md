@@ -1,4 +1,4 @@
-# Corra
+# Metehan Karataş
 
 Antalya'da yaşayan full stack geliştiriciyim. Next.js, Node.js ve ASP.NET Core ile web siteleri, yönetim panelleri ve yapay zekâ araçları geliştiriyorum.
 
