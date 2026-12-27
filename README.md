@@ -19,6 +19,7 @@ WhatsApp, Instagram ve Messenger mesajlarını tek yerde toplayan çok kiracıl�
 
 | Proje | Ne yapıyor | Teknoloji |
 | --- | --- | --- |
+| [ArenaTürk](https://arenaturk.net) | Staj yaptığım ajansın Türkçe ve İngilizce sitesi. Tek başıma geliştirdim. | ASP.NET Core MVC, MSSQL |
 | [USAGRO](https://usagrogubre.com) | E-ticaret mağazası. Ön yüzünü ekiple geliştirdim. | ASP.NET Core MVC, MSSQL |
 | [corradev.com](https://corradev.com) | Türkçe ve İngilizce kişisel sitem | HTML, CSS, JavaScript |
 | [lxc-web](https://github.com/corra-dev/lxc-web) | USB yazıcı ve tarayıcıyı ağdaki herkese açan sunucu | Python, FastAPI |
